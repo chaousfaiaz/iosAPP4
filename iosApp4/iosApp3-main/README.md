@@ -1,4 +1,4 @@
-iOSApp3 – Scavenger Hunt App
+iOSApp4 is the newer version of  – Scavenger Hunt App
 Your city’s Chamber of Commerce wants you to create a scavenger hunt app that provides discounts and prizes to promote local businesses that wish to participate (restaurants, movie theatres, book stores, etc.).
 There are 10 items hidden at various local businesses, and the app should provide clues for each one. When a participant locates an item, they must take a picture of it in the app. When all items have been found, 
 they can submit their results online. If they successfully found 5 or more items, they’ll receive a 10% discount code. If they successfully found 7 or more items, they’ll instead receive a 20% discount code. 
